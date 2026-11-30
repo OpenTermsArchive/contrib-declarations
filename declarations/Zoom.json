@@ -2,17 +2,13 @@
   "name": "Zoom",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://zoom.us/terms",
+      "fetch": "https://www.zoom.com/en/trust/terms/",
       "select": [
-        "main"
+        "main#main"
       ],
       "remove": [
-        ".fdn-breadcrumb__list"
-      ],
-      "filter": [
-        "removeAmpDeviceId"
-      ],
-      "executeClientScripts": true
+        ".fdn-breadcrumb"
+      ]
     },
     "Privacy Policy": {
       "fetch": "https://zoom.us/privacy",
