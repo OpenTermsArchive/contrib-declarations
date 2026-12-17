@@ -13,6 +13,7 @@ dataset: http://86.54.83.7/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/contrib-declarations
 versions: https://github.com/OpenTermsArchive/contrib-versions
 snapshots: https://github.com/OpenTermsArchive/contrib-snapshots
+trackingResults: https://github.com/OpenTermsArchive/contrib-tracking-results
 donations: https://opencollective.com/opentermsarchive/projects/contrib-collection
 logo: https://opentermsarchive.org/images/collections/contrib.png
 languages: [en, fr]
