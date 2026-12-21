@@ -9,7 +9,7 @@ description: |
   It's the largest collections in the federation, tracking over 300 services maintained by volunteer contributors. It is also a good entry point into the Open Terms Archive ecosystem to become familiar with monitoring and change analysis.
   
   The data in this collection has been reused in a variety of projects, from research into the impact of social media usage conditions on human rights, to improving the readability of documents.
-dataset: https://github.com/OpenTermsArchive/contrib-versions/releases
+dataset: http://86.54.83.7/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/contrib-declarations
 versions: https://github.com/OpenTermsArchive/contrib-versions
 snapshots: https://github.com/OpenTermsArchive/contrib-snapshots
