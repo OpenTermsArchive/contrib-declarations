@@ -34,11 +34,7 @@
     },
     "dataset": {
       "title": "contrib collection dataset",
-      "versionsRepositoryURL": "https://github.com/OpenTermsArchive/contrib-versions",
-      "datagouv": {
-        "organizationIdOrSlug": "5ce284728b4c415a86c1fa31",
-        "frequency": "weekly"
-      }
+      "versionsRepositoryURL": "https://github.com/OpenTermsArchive/contrib-versions"
     },
     "logger": {
       "timestampPrefix": false,
@@ -65,6 +61,28 @@
     },
     "collectionApi": {
       "url": "http://127.0.0.1:3000/collection-api/v1"
+    },
+    "logger": {
+      "timestampPrefix": false,
+      "sendMailOnError": {
+        "to": "admin@opentermsarchive.org",
+        "from": "noreply@opentermsarchive.org"
+      },
+      "smtp": {
+        "host": "smtp-relay.brevo.com",
+        "port": 2525,
+        "username": "admin@opentermsarchive.org"
+      }
+    }
+  },
+  "@opentermsarchive/dataset-publisher": {
+    "collectionApi": {
+      "url": "http://127.0.0.1:3000/collection-api/v1"
+    },
+    "versionsRepositoryURL": "https://github.com/OpenTermsArchive/contrib-versions",
+    "datagouv": {
+      "organizationIdOrSlug": "5ce284728b4c415a86c1fa31",
+      "frequency": "weekly"
     },
     "logger": {
       "timestampPrefix": false,
