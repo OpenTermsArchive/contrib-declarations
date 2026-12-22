@@ -13,11 +13,14 @@
     "start:schedule": "npm run start -- --schedule",
     "start:modified": "git diff -z --name-only HEAD $(git merge-base HEAD origin/main) -- ./declarations/ | tr '\\0' '\\n' | grep -v .history | grep -v .filters | sed 's/declarations\\///g' | sed 's/.json//g' | sed 's/.*/\"&\"/' | xargs -r npm run start -- --services",
     "dataset": "ota dataset",
-    "dataset:schedule": "npm run dataset -- --publish --schedule",
+    "dataset:schedule": "npm run dataset -- --schedule",
+    "dataset-publisher": "ota-dataset-publisher publish",
+    "dataset-publisher:schedule": "npm run dataset-publisher -- --schedule",
     "issue-reporter": "ota-issue-reporter sync",
     "issue-reporter:schedule": "npm run issue-reporter -- --schedule"
   },
   "dependencies": {
+    "@opentermsarchive/dataset-publisher": "1.0.0",
     "@opentermsarchive/engine": "17.1.0",
     "@opentermsarchive/issue-reporter": "1.0.1",
     "isomorphic-fetch": "^3.0.0"
