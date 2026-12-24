@@ -20,6 +20,20 @@
       ],
       "executeClientScripts": true,
       "validUntil": "2024-07-18T18:19:50Z"
+    },
+    {
+      "fetch": "https://zoom.us/terms",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".fdn-breadcrumb__list"
+      ],
+      "filter": [
+        "removeAmpDeviceId"
+      ],
+      "executeClientScripts": true,
+      "validUntil": "2026-11-30T13:11:02Z"
     }
   ]
 }
