@@ -1,0 +1,13 @@
+{
+  "name": "Epic Games",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://legal.epicgames.com/epicgames/tos",
+      "select": [".eula-key-title", ".eula-key-body"]
+    },
+    "Privacy Policy": {
+      "fetch": "https://legal.epicgames.com/epicgames/privacy-policy",
+      "select": [".eula-key-title", ".eula-key-body"]
+    }
+  }
+}
