@@ -2,12 +2,18 @@
   "name": "PlayStation Network",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://www.playstation.com/en-us/legal/psn-terms-of-service/",
+      "fetch": "https://www.playstation.com/en-us/legal/terms-of-service/",
       "select": [
         ".gpdc-section"
       ],
       "remove": [
         ".media-block__inner"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://www.playstation.com/en-us/legal/privacy-policy/",
+      "select": [
+        ".txt-block__paragraph"
       ]
     }
   }
