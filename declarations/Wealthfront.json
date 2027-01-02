@@ -1,0 +1,9 @@
+{
+  "name": "Wealthfront",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.wealthfront.com/legal/privacy",
+      "select": ".static-disclosures-ofa-privacy-component"
+    }
+  }
+}
